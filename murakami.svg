@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <!-- Background -->
+  <circle cx="40" cy="40" r="40" fill="#1e2835"/>
+  <!-- Body -->
+  <ellipse cx="40" cy="72" rx="22" ry="15" fill="#16202c"/>
+  <path d="M28 62 Q40 58 52 62 L56 72 Q40 78 24 72 Z" fill="#1e3048"/>
+  <!-- Simple shirt/turtleneck -->
+  <path d="M34 60 Q40 58 46 60 L46 66 Q40 64 34 66 Z" fill="#253d56"/>
+  <!-- Head -->
+  <ellipse cx="40" cy="37" rx="15" ry="17" fill="#d4a878"/>
+  <!-- Dark hair -->
+  <ellipse cx="40" cy="25" rx="15" ry="8" fill="#1a1008"/>
+  <path d="M25 28 Q21 35 23 44 Q25 41 27 38" fill="#140c04"/>
+  <path d="M55 28 Q59 35 57 44 Q55 41 53 38" fill="#140c04"/>
+  <!-- Hair on sides and top detail -->
+  <rect x="25" y="22" width="30" height="7" rx="3" fill="#1a1008"/>
+  <!-- Face -->
+  <!-- Glasses frames (his signature look) -->
+  <rect x="29" y="33" width="10" height="7" rx="3" fill="none" stroke="#6eb0d4" stroke-width="1.5"/>
+  <rect x="41" y="33" width="10" height="7" rx="3" fill="none" stroke="#6eb0d4" stroke-width="1.5"/>
+  <line x1="39" y1="36" x2="41" y2="36" stroke="#6eb0d4" stroke-width="1.5"/>
+  <line x1="29" y1="36" x2="27" y2="35" stroke="#6eb0d4" stroke-width="1.5"/>
+  <line x1="51" y1="36" x2="53" y2="35" stroke="#6eb0d4" stroke-width="1.5"/>
+  <!-- Eyes behind glasses -->
+  <circle cx="34" cy="37" r="1.8" fill="#2a1a08"/>
+  <circle cx="46" cy="37" r="1.8" fill="#2a1a08"/>
+  <!-- Subtle nose -->
+  <path d="M39 39 Q40 42 41 39" stroke="#b8926a" stroke-width="0.7" fill="none"/>
+  <!-- Subtle mouth - slight smile -->
+  <path d="M36 44 Q40 46 44 44" stroke="#a07858" stroke-width="1" fill="none" stroke-linecap="round"/>
+  <!-- Music note accent (his jazz love) -->
+  <text x="57" y="22" font-size="10" fill="#6eb0d4" opacity="0.6" font-family="serif">♪</text>
+  <!-- Cat silhouette small accent -->
+  <path d="M14 20 Q16 16 18 18 Q20 14 22 18 Q22 22 18 23 Q14 22 14 20Z" fill="#6eb0d4" opacity="0.3"/>
+</svg>

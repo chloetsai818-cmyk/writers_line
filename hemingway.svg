@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <!-- Background -->
+  <circle cx="40" cy="40" r="40" fill="#1f2d1e"/>
+  <!-- Body/shirt -->
+  <ellipse cx="40" cy="72" rx="24" ry="16" fill="#1a2618"/>
+  <path d="M26 64 L30 58 Q40 56 50 58 L54 64 L60 72 Q40 78 20 72 Z" fill="#2d4028"/>
+  <!-- Collar open shirt -->
+  <path d="M36 58 L40 64 L44 58" stroke="#4a6344" stroke-width="1.5" fill="none"/>
+  <!-- Head -->
+  <ellipse cx="40" cy="37" rx="17" ry="19" fill="#c4946a"/>
+  <!-- White/grey hair -->
+  <ellipse cx="40" cy="24" rx="17" ry="9" fill="#d0ccc8"/>
+  <path d="M23 28 Q19 36 21 46 Q24 42 26 39" fill="#c8c4c0"/>
+  <path d="M57 28 Q61 36 59 46 Q56 42 54 39" fill="#c8c4c0"/>
+  <!-- White beard (his signature) -->
+  <path d="M28 46 Q30 52 32 56 Q40 60 48 56 Q50 52 52 46 Q46 50 40 50 Q34 50 28 46 Z" fill="#e8e4e0"/>
+  <path d="M32 56 Q36 62 40 63 Q44 62 48 56" fill="#dedad6"/>
+  <!-- Mustache -->
+  <path d="M33 43 Q40 46 47 43" stroke="#d0ccc8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Eyes -->
+  <ellipse cx="34" cy="36" rx="2.8" ry="2.5" fill="#f0dfc0"/>
+  <ellipse cx="46" cy="36" rx="2.8" ry="2.5" fill="#f0dfc0"/>
+  <circle cx="34" cy="36" r="1.4" fill="#2a1a08"/>
+  <circle cx="46" cy="36" r="1.4" fill="#2a1a08"/>
+  <!-- Eyebrows (thick) -->
+  <path d="M31 32 Q34 31 37 32" stroke="#8a7060" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M43 32 Q46 31 49 32" stroke="#8a7060" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Nose -->
+  <path d="M39 36 Q38 40 40 41 Q42 40 41 36" stroke="#a07858" stroke-width="0.8" fill="none"/>
+  <!-- Small fishing hook accent -->
+  <path d="M60 20 Q64 18 65 22 Q65 26 62 26" stroke="#7eb87e" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.7"/>
+</svg>

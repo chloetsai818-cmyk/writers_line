@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Writer Group Chat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;1,400&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════ HERO / HOME ═══════════════════════ -->
+  <main id="page-home" class="page active">
+
+    <!-- Decorative background noise overlay -->
+    <div class="bg-texture" aria-hidden="true"></div>
+
+    <!-- Nav bar -->
+    <nav class="nav">
+      <div class="nav-logo">
+        <span class="nav-logo-icon">✦</span>
+        <span>Writer Group Chat</span>
+      </div>
+      <div class="nav-tagline">An AI literary salon</div>
+    </nav>
+
+    <!-- Hero section -->
+    <section class="hero">
+      <div class="hero-eyebrow">A Literary Thought Experiment</div>
+      <h1 class="hero-title">
+        把世界上的作家<br/>
+        <em>拉進同一個群組。</em>
+      </h1>
+      <p class="hero-subtitle">
+        輸入一個話題，看看他們會文學交流，<br class="br-desktop"/>還是直接吵起來。
+      </p>
+      <button class="btn-primary" id="btn-start">
+        <span>開始群聊</span>
+        <span class="btn-arrow">→</span>
+      </button>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>認識作家們</span>
+        <span class="scroll-arrow">↓</span>
+      </div>
+    </section>
+
+    <!-- Writers Showcase (scrollable teaser) -->
+    <section class="writers-preview-section">
+      <div class="writers-preview-label">今日在線</div>
+      <div class="writers-preview-row">
+
+        <div class="writer-preview-card" data-writer="shakespeare">
+          <div class="wpc-avatar" style="background: var(--col-shakespeare);">
+            <img src="avatars/shakespeare.svg" alt="Shakespeare" />
+          </div>
+          <div class="wpc-name">Shakespeare</div>
+          <div class="wpc-tagline">Poetic, dramatic, and obsessed with fate.</div>
+        </div>
+
+        <div class="writer-preview-card" data-writer="hemingway">
+          <div class="wpc-avatar" style="background: var(--col-hemingway);">
+            <img src="avatars/hemingway.svg" alt="Hemingway" />
+          </div>
+          <div class="wpc-name">Hemingway</div>
+          <div class="wpc-tagline">Direct, concise, and brutally honest.</div>
+        </div>
+
+        <div class="writer-preview-card" data-writer="murakami">
+          <div class="wpc-avatar" style="background: var(--col-murakami);">
+            <img src="avatars/murakami.svg" alt="Murakami" />
+          </div>
+          <div class="wpc-name">Murakami</div>
+          <div class="wpc-tagline">Dreamlike, reflective, and slightly surreal.</div>
+        </div>
+
+        <div class="writer-preview-card" data-writer="jinyong">
+          <div class="wpc-avatar" style="background: var(--col-jinyong);">
+            <img src="avatars/jinyong.svg" alt="Jin Yong" />
+          </div>
+          <div class="wpc-name">Jin Yong</div>
+          <div class="wpc-tagline">Martial arts philosophy and human nature.</div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════ SETUP PAGE ═══════════════════════ -->
+  <main id="page-setup" class="page">
+
+    <div class="bg-texture" aria-hidden="true"></div>
+
+    <nav class="nav">
+      <div class="nav-logo">
+        <span class="nav-logo-icon">✦</span>
+        <span>Writer Group Chat</span>
+      </div>
+      <button class="btn-ghost" id="btn-back-home">← 返回首頁</button>
+    </nav>
+
+    <div class="setup-container">
+
+      <!-- Step 1: Writer Selection -->
+      <section class="setup-section" id="section-writers">
+        <div class="setup-step-badge">Step 01</div>
+        <h2 class="setup-section-title">選擇你的作家陣容</h2>
+        <p class="setup-section-desc">選擇 2 到 4 位作家，他們將在群聊中分享彼此的觀點。</p>
+
+        <div class="writer-card-grid">
+
+          <div class="writer-card" data-writer="shakespeare" role="checkbox" aria-checked="false" tabindex="0">
+            <div class="wc-selected-badge">✓</div>
+            <div class="wc-avatar" style="background: var(--col-shakespeare);">
+              <img src="avatars/shakespeare.svg" alt="" />
+            </div>
+            <div class="wc-body">
+              <div class="wc-era">1564 – 1616 · England</div>
+              <div class="wc-name">William Shakespeare</div>
+              <div class="wc-desc">Poetic, dramatic, and obsessed with fate. His characters wrestle with ambition, love, and mortality—never quietly.</div>
+              <div class="wc-tags">
+                <span class="tag">Drama</span>
+                <span class="tag">Tragedy</span>
+                <span class="tag">Sonnets</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="writer-card" data-writer="hemingway" role="checkbox" aria-checked="false" tabindex="0">
+            <div class="wc-selected-badge">✓</div>
+            <div class="wc-avatar" style="background: var(--col-hemingway);">
+              <img src="avatars/hemingway.svg" alt="" />
+            </div>
+            <div class="wc-body">
+              <div class="wc-era">1899 – 1961 · America</div>
+              <div class="wc-name">Ernest Hemingway</div>
+              <div class="wc-desc">Direct, concise, and brutally honest. The iceberg theory: what's unsaid matters more than what's said.</div>
+              <div class="wc-tags">
+                <span class="tag">Minimalism</span>
+                <span class="tag">War</span>
+                <span class="tag">Lost Generation</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="writer-card" data-writer="murakami" role="checkbox" aria-checked="false" tabindex="0">
+            <div class="wc-selected-badge">✓</div>
+            <div class="wc-avatar" style="background: var(--col-murakami);">
+              <img src="avatars/murakami.svg" alt="" />
+            </div>
+            <div class="wc-body">
+              <div class="wc-era">1949 – · Japan</div>
+              <div class="wc-name">Haruki Murakami</div>
+              <div class="wc-desc">Dreamlike, reflective, and slightly surreal. Jazz, loneliness, and cats appear in unexpected places.</div>
+              <div class="wc-tags">
+                <span class="tag">Magic Realism</span>
+                <span class="tag">Loneliness</span>
+                <span class="tag">Music</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="writer-card" data-writer="jinyong" role="checkbox" aria-checked="false" tabindex="0">
+            <div class="wc-selected-badge">✓</div>
+            <div class="wc-avatar" style="background: var(--col-jinyong);">
+              <img src="avatars/jinyong.svg" alt="" />
+            </div>
+            <div class="wc-body">
+              <div class="wc-era">1924 – 2018 · China</div>
+              <div class="wc-name">金庸 Jin Yong</div>
+              <div class="wc-desc">Martial arts philosophy and the complexity of human nature. Loyalty, betrayal, and honor live in the jianghu.</div>
+              <div class="wc-tags">
+                <span class="tag">Wuxia</span>
+                <span class="tag">Philosophy</span>
+                <span class="tag">Honor</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="selection-counter" id="selection-counter">
+          已選擇 <span id="selected-count">0</span> 位作家
+          <span class="selection-hint">（最少 2 位，最多 4 位）</span>
+        </div>
+
+      </section>
+
+      <!-- Step 2: Topic Input -->
+      <section class="setup-section" id="section-topic">
+        <div class="setup-step-badge">Step 02</div>
+        <h2 class="setup-section-title">給他們一個話題</h2>
+        <p class="setup-section-desc">輸入任何你想討論的話題——越深刻越有趣。</p>
+
+        <div class="topic-input-wrapper">
+          <textarea
+            id="topic-input"
+            class="topic-textarea"
+            placeholder="輸入討論話題…&#10;例如：愛情是命運還是選擇？"
+            rows="3"
+            maxlength="200"
+          ></textarea>
+          <div class="topic-char-count"><span id="char-count">0</span> / 200</div>
+        </div>
+
+        <div class="topic-suggestions">
+          <div class="suggestions-label">需要靈感？試試這些：</div>
+          <div class="suggestions-list">
+            <button class="suggestion-chip" data-topic="愛情是命運還是選擇？">愛情是命運還是選擇？</button>
+            <button class="suggestion-chip" data-topic="人為什麼要旅行？">人為什麼要旅行？</button>
+            <button class="suggestion-chip" data-topic="如果可以重來一次人生，你會選擇同樣的路嗎？">如果可以重來一次人生？</button>
+            <button class="suggestion-chip" data-topic="什麼是真正的英雄主義？">什麼是真正的英雄主義？</button>
+            <button class="suggestion-chip" data-topic="孤獨是人生的必要條件嗎？">孤獨是必要的嗎？</button>
+            <button class="suggestion-chip" data-topic="文字的力量比刀劍更強大嗎？">文字 vs. 刀劍？</button>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- CTA -->
+      <div class="setup-cta">
+        <button class="btn-primary btn-large" id="btn-generate" disabled>
+          <span>召喚群聊</span>
+          <span class="btn-arrow">✦</span>
+        </button>
+        <div class="setup-cta-hint" id="cta-hint">請先選擇至少 2 位作家並輸入話題</div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ═══════════════════════ CHAT PAGE ═══════════════════════ -->
+  <main id="page-chat" class="page">
+
+    <div class="bg-texture" aria-hidden="true"></div>
+
+    <nav class="nav nav-chat">
+      <button class="btn-ghost" id="btn-back-setup">← 重新設定</button>
+      <div class="chat-nav-info">
+        <div class="chat-nav-title" id="chat-nav-topic-display">群聊進行中</div>
+        <div class="chat-nav-members" id="chat-nav-members"></div>
+      </div>
+      <button class="btn-ghost btn-new-chat" id="btn-new-chat">新話題 +</button>
+    </nav>
+
+    <!-- Chat header -->
+    <div class="chat-header">
+      <div class="chat-header-group-icon">✦</div>
+      <div class="chat-header-info">
+        <div class="chat-header-title">文學書房</div>
+        <div class="chat-header-topic" id="chat-header-topic"></div>
+        <div class="chat-header-members" id="chat-header-members"></div>
+      </div>
+    </div>
+
+    <!-- Messages area -->
+    <div class="chat-messages-area" id="chat-messages-area">
+      <!-- messages injected here -->
+    </div>
+
+    <!-- Chat footer -->
+    <div class="chat-footer">
+      <div class="chat-footer-inner">
+        <div class="chat-footer-label">這場對話由 AI 生成，靈感來自各位作家的文學風格。</div>
+        <button class="btn-secondary" id="btn-regenerate">
+          <span>換個版本</span>
+          <span>↺</span>
+        </button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Loading Overlay -->
+  <div class="loading-overlay" id="loading-overlay" aria-hidden="true">
+    <div class="loading-inner">
+      <div class="loading-spinner">✦</div>
+      <div class="loading-text" id="loading-text">正在召喚作家們…</div>
+      <div class="loading-subtext">請稍候，大師們正在整理思緒</div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

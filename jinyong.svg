@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <!-- Background -->
+  <circle cx="40" cy="40" r="40" fill="#2d1a1a"/>
+  <!-- Traditional Chinese garment -->
+  <ellipse cx="40" cy="72" rx="24" ry="16" fill="#221010"/>
+  <path d="M24 62 L28 55 L40 52 L52 55 L56 62 L60 72 Q40 80 20 72 Z" fill="#3d1818"/>
+  <!-- Mandarin collar detail -->
+  <path d="M35 54 L40 52 L45 54" stroke="#d47070" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M35 56 L40 54 L45 56" stroke="#d47070" stroke-width="0.8" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <!-- Traditional frog button -->
+  <circle cx="40" cy="56" r="2" fill="#d47070" opacity="0.6"/>
+  <!-- Head -->
+  <ellipse cx="40" cy="37" rx="15" ry="18" fill="#c49068"/>
+  <!-- Grey/white hair, dignified elder -->
+  <ellipse cx="40" cy="24" rx="15" ry="8" fill="#ccc8c0"/>
+  <path d="M25 27 Q21 35 23 44 Q26 40 27 37" fill="#c4c0b8"/>
+  <path d="M55 27 Q59 35 57 44 Q54 40 53 37" fill="#c4c0b8"/>
+  <!-- Thin white beard of a scholar -->
+  <path d="M36 50 Q40 54 44 50 Q42 58 40 60 Q38 58 36 50Z" fill="#d8d4cc"/>
+  <path d="M40 60 L40 66" stroke="#d8d4cc" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Mustache - thin scholar style -->
+  <path d="M34 44 Q37 46 40 45 Q43 46 46 44" stroke="#c4c0b8" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <!-- Eyes - wise, slightly narrowed -->
+  <path d="M30 37 Q34 35 38 37 Q34 40 30 37Z" fill="#f0dfc0"/>
+  <path d="M42 37 Q46 35 50 37 Q46 40 42 37Z" fill="#f0dfc0"/>
+  <ellipse cx="34" cy="37" rx="1.8" ry="1.5" fill="#1a0808"/>
+  <ellipse cx="46" cy="37" rx="1.8" ry="1.5" fill="#1a0808"/>
+  <!-- Eyebrows - slightly angled, distinguished -->
+  <path d="M30 33 Q34 32 38 33" stroke="#8a7060" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M42 33 Q46 32 50 33" stroke="#8a7060" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <!-- Wrinkle lines of wisdom -->
+  <path d="M27 37 Q26 39 27 41" stroke="#b08868" stroke-width="0.5" fill="none" opacity="0.4"/>
+  <path d="M53 37 Q54 39 53 41" stroke="#b08868" stroke-width="0.5" fill="none" opacity="0.4"/>
+  <!-- Sword/jiang accent in background -->
+  <path d="M62 14 L66 10 L67 11 L63 15 L67 22 L65 22 L62 17 L59 22 L57 22 Z" fill="#d47070" opacity="0.4"/>
+  <!-- Chinese character hint -->
+  <text x="13" y="22" font-size="9" fill="#d47070" opacity="0.35" font-family="serif">俠</text>
+</svg>
